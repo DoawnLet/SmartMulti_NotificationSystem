@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="StructureOfProject.txt" />
+  </Folder>
+  <Project Path="Notification.Application/Notification.Application.csproj" />
+  <Project Path="Notification.Domain/Notification.Domain.csproj" />
+  <Project Path="Notification.Infrastructure/Notification.Infrastructure.csproj" />
+  <Project Path="Notification.Worker/Notification.Worker.csproj" />
+  <Project Path="Notification.Tests/Notification.Tests.csproj" />
+  <Project Path="SmartMulti_NotificationSystem/SmartMulti_NotificationSystem.csproj" />
+</Solution>

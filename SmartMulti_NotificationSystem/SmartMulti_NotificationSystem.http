@@ -1,0 +1,6 @@
+@SmartMulti_NotificationSystem_HostAddress = http://localhost:5211
+
+GET {{SmartMulti_NotificationSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
